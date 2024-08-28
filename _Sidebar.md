@@ -5,3 +5,6 @@
 * [Modelo Conceptual](https://github.com/Juanstaro/ProyectoIngSoftware/wiki/Modelo-Conceptual)
 
 ***
+
+[Requerimientos](https://github.com/vinnikam/RepoBaseParqueo/wiki/requerimientos)
+[Casos de Uso](https://github.com/vinnikam/RepoBaseParqueo/wiki/Casos-de-Uso)
