@@ -1,1 +1,3 @@
 Enunciado 
+Desarrollaremos una aplicación móvil y web integral para clubes de fútbol, enfocada en la gestión eficiente de la asistencia y los pagos. La solución permitirá registrar automáticamente la asistencia a entrenamientos y partidos, así como administrar cuotas y otros cargos mediante métodos de pago electrónicos. Además, ofrecerá funcionalidades para generar reportes financieros, enviar notificaciones y facilitar la comunicación interna entre jugadores y administradores. Con esta aplicación, buscamos mejorar la transparencia, reducir la carga administrativa y optimizar la experiencia general para todos los miembros del club.
+
