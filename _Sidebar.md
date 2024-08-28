@@ -12,3 +12,7 @@
 * [Casos de Uso](https://github.com/vinnikam/RepoBaseParqueo/wiki/Casos-de-Uso)
 
 ***
+
+**Diseño UML de la solución**
+
+* [Diseño UML de la solución](https://github.com/vinnikam/RepoBaseParqueo/wiki/Dise%C3%B1o-UML-de-la-soluci%C3%B3n)
