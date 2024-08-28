@@ -8,7 +8,7 @@
 **Análisis**
 
 * [Requerimientos](https://github.com/Juanstaro/ProyectoIngSoftware/wiki/Requerimientos)
-* [Casos de Uso](https://github.com/vinnikam/RepoBaseParqueo/wiki/Casos-de-Uso)
+* [Casos de Uso](https://github.com/Juanstaro/ProyectoIngSoftware/wiki/Casos-de-uso)
 
 ***
 
