@@ -7,7 +7,7 @@
 
 **Análisis**
 
-* [Requerimientos](https://github.com/vinnikam/RepoBaseParqueo/wiki/requerimientos)
+* [Requerimientos](https://github.com/Juanstaro/ProyectoIngSoftware/wiki/Requerimientos)
 * [Casos de Uso](https://github.com/vinnikam/RepoBaseParqueo/wiki/Casos-de-Uso)
 
 ***
