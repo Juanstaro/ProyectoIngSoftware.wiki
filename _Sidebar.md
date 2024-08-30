@@ -1,8 +1,8 @@
 # **Modelo Conceptual**
 
-* [Enunciado del proyecto](https://github.com/Juanstaro/ProyectoIngSoftware/wiki/Enunciado-del-proyecto)
-* [Modelo Conceptual](https://github.com/Juanstaro/ProyectoIngSoftware/wiki/Modelo-Conceptual)
-* [DETALLES](https://github.com/Juanstaro/ProyectoIngSoftware/wiki/DETALLES)
+### * [Enunciado del proyecto](https://github.com/Juanstaro/ProyectoIngSoftware/wiki/Enunciado-del-proyecto)
+### * [Modelo Conceptual](https://github.com/Juanstaro/ProyectoIngSoftware/wiki/Modelo-Conceptual)
+### * [DETALLES](https://github.com/Juanstaro/ProyectoIngSoftware/wiki/DETALLES)
 
 ***
 
