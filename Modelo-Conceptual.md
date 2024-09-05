@@ -1,5 +1,3 @@
-![modelo conceptual](https://github.com/user-attachments/assets/45453376-fad9-4413-ba93-240b579973e6)
-
 
 ***
 <html xmlns:v="urn:schemas-microsoft-com:vml"
@@ -116,6 +114,9 @@ td
 	border-right:.5pt solid windowtext;
 	border-bottom:.5pt solid windowtext;
 	border-left:none;}
+![modelo conceptual](https://github.com/user-attachments/assets/c66d4cdd-98f6-4002-8aea-73d1e35e30d9)
+![modelo conceptual](https://github.com/user-attachments/assets/d3125bb2-16d3-4a71-b0e8-050651fcb6e5)
+
 -->
 </style>
 </head>
