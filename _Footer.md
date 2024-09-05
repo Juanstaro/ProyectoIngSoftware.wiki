@@ -1,27 +1,27 @@
 # REQUISITOS:
 
 
-** 1. Requisitos Funcionales**
+* 1. Requisitos Funcionales*
 
- **1.1. Registro de equipo:**
+ *1.1. Registro de equipo:*
 
 - El usuario ingresa los datos del equipo (nombre, categoría, jugadores, entrenador) en una página dedicada al registro.
 - El equipo queda almacenado en el sistema con un identificador único.
 
 
-** 1.2. Proceso de pago:**
+ * 1.2. Proceso de pago:*
 
 - El usuario es redirigido a una página para completar el pago tras registrar el equipo.
 - Se ofrecen varias opciones de pago, y tras completar el proceso, se genera un recibo.
 - Los jugadores pueden consultar su historial de pagos y realizar pagos en línea desde una página de gestión de pagos.
 
 
-** 1.3. Programación de entrenamientos:**
+ * 1.3. Programación de entrenamientos:*
 
 - En una página dedicada, el usuario puede seleccionar horarios de entrenamientos y confirmar la participación del equipo.
 
-
-** 1.4. Gestión de partidos:**
+ 
+ * 1.4. Gestión de partidos:*
 
 - Los usuarios acceden a una página donde pueden inscribir al equipo en competiciones, ver calendarios de partidos.
 
