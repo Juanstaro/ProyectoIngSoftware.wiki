@@ -34,7 +34,7 @@
 
 - La aplicación web debe ser desarrollada usando tecnologías estándar como HTML, CSS, lenguaje Java.
 Se utilizará una base de datos relacional como MySQL para almacenar datos de equipos, jugadores, pagos, y asistencia.
-Debe ser compatible con navegadores modernos como Chrome, Firefox, Safari y Edge.
+Debe ser compatible con navegadores modernos como Chrome, Firefox y Edge.
 
 
  2.2. Seguridad:
