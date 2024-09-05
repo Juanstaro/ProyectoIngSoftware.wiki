@@ -1,4 +1,4 @@
-1. Requisitos Funcionales:
+**1. Requisitos Funcionales:**
 
  1.1. Registro de equipo:
 
@@ -28,7 +28,7 @@
 - Los administradores pueden registrar y consultar la asistencia de jugadores en entrenamientos y partidos desde una página específica para esta función.
 
 
-2. Requisitos Técnicos:
+**2. Requisitos Técnicos:**
 
  2.1. Plataforma de desarrollo:
 
@@ -42,7 +42,7 @@ Debe ser compatible con navegadores modernos como Chrome, Firefox, Safari y Edge
 - Implementar autenticación segura (login de usuarios) y roles para diferentes tipos de usuarios (administradores y jugadores).
 
 
-3. Requisitos de Interfaz de Usuario:
+**3. Requisitos de Interfaz de Usuario:**
 
  3.1.Diseño intuitivo:
 
