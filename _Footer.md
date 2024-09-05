@@ -1,4 +1,6 @@
-## **Requisitos Funcionales:**
+REQUISITOS:# 
+
+**1. Requisitos Funcionales**
 
  **1.1. Registro de equipo:**
 
