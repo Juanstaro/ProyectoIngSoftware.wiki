@@ -1,19 +1,5 @@
-![modelo conceptual](https://github.com/user-attachments/assets/a810edc1-20ba-4aa0-b885-efd1e1e170b4)
-***
-<html xmlns:o="urn:schemas-microsoft-com:office:office"
-xmlns:x="urn:schemas-microsoft-com:office:excel"
-xmlns="http://www.w3.org/TR/REC-html40">
 
-<head>
-
-<meta name=ProgId content=Excel.Sheet>
-<meta name=Generator content="Microsoft Excel 15">
-<link id=Main-File rel=Main-File
-href="file:///C:/Users/Mostrador%201/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
-<link rel=File-List
-href="file:///C:/Users/Mostrador%201/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
-
-[4e108c82-1f3f-4346-966a-d4bde44ec4b7.pdf](https://github.com/user-attachments/files/16901243/4e108c82-1f3f-4346-966a-d4bde44ec4b7.pdf)
+![4e108c82-1f3f-4346-966a-d4bde44ec4b7_page-0001](https://github.com/user-attachments/assets/b49725d9-fde0-4b49-be3d-a52da556809f)
 
 
 <style>
