@@ -1,6 +1,5 @@
 ![modelo conceptual](https://github.com/user-attachments/assets/a810edc1-20ba-4aa0-b885-efd1e1e170b4)
-
-
+***
 <html xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:x="urn:schemas-microsoft-com:office:excel"
 xmlns="http://www.w3.org/TR/REC-html40">
