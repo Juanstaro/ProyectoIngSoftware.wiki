@@ -122,7 +122,7 @@ td
 
 CONCEPTO | DESCRIPCION | OBSERVACIONES
 -- | -- | --
-USUARIOS | Un usuario jugador puede consultar y   realizar varios pagos relacionados a su equipo. |  
+USUARIOS | Cuenta del sistema para jugadores o administradores, con roles definidos.. |  
 EQUIPOS | Representa Conjunto de jugadores   pertenecientes a una categoría específica, con un entrenador asignado. |  
 JUGADORES | Representa Participante registrado en   el equipo, con datos personales y posición en el equipo. |  
 ENTRENADORES | Representa Persona responsable de   dirigir un equipo. |  
