@@ -1,4 +1,4 @@
-REQUISITOS:# 
+# REQUISITOS:
 
 **1. Requisitos Funcionales**
 
