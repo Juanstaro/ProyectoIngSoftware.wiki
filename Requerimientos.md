@@ -8,7 +8,7 @@
 
  1.2. Proceso de pago:
 
-- El usuario sino esta registrado es redirigido a una página para completar el pago tras registrar el equipo.
+- El usuario es redirigido a una página para completar el pago tras registrar el equipo.
 - Se ofrecen varias opciones de pago, y tras completar el proceso, se genera un recibo.
 - Los jugadores pueden consultar su historial de pagos y realizar pagos en línea desde una página de gestión de pagos.
 
