@@ -121,10 +121,10 @@ ENTRENAMIENTOS | Representa Sesión de preparación   programada para los jugado
 ASISTENCIAS | Representa Registro de la presencia   de jugadores en entrenamientos o partidos. |  
 PAGOS | Representa Registro de los pagos   realizados por los jugadores, con monto, fecha y estado. |  
 EQUIPOS-PARTIDOS | Un equipo tiene varios jugadores, un   jugador pertenece a un solo equipo. | 1-N
-EQUIPOS-ENTRENADORES | Un equipo tiene un solo entrenador   asignado. | 1-N
+EQUIPOS-ENTRENADORES | Un equipo tiene un solo entrenador   asignado. | 1-1
 EQUIPOS-PAGOS | Un equipo puede tener muchos pagos   asociados, realizados por sus jugadores. | 1-N
 EQUIPOS-JUGADORES | Un equipo puede tener muchos   jugadores, y cada jugador pertenece a un solo equipo. | 1-N
-EQUIPO-ENTRENAMIENTOS | Un equipo puede tener varios   entrenamientos programados. | 1--1
+EQUIPO-ENTRENAMIENTOS | Un equipo puede tener varios   entrenamientos programados. | 1-N
 JUGADORES-PAGOS | Un jugador puede realizar varios   pagos. | 1-N
 JUGADORES-ASISTENCIAS | Un jugador puede tener muchas   asistencias registradas en entrenamientos o partidos. | 1-N
 PARTIDOS-ASISTENCIAS | Un partido puede tener muchas   asistencias registradas de jugadores que participaron. | 1-N
