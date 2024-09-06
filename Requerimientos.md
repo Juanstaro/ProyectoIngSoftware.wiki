@@ -3,7 +3,7 @@
  1.1. Registro de equipo:
 
 - El usuario ingresa los datos del equipo (nombre, categoría, jugadores, entrenador) en una página dedicada al registro.
-- El equipo queda almacenado en el sistema con un identificador único.
+- El equipo queda almacenado en la base de datos del sistema.
 
 
  1.2. Proceso de pago:
