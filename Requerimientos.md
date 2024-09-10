@@ -15,15 +15,16 @@
 
 ### Página de Partidos
 
-El usuario desea que esta página tenga el título "Categorías" y presente cuatro botones: "Niños", "Adolescentes", "Adultos", y "Salir".
-El botón "Salir" debe redirigir al usuario a la Página 2.
-Los botones de categorías deben llevar al usuario a la Página de Categoría correspondiente.
-Página de Categoría
+- El usuario desea que esta página tenga el título "Categorías" y presente cuatro botones: "Niños", "Adolescentes", "Adultos", y "Salir".
+- El botón "Salir" debe redirigir al usuario a la Página 2.
+- Los botones de categorías deben llevar al usuario a la Página de Categoría correspondiente.
 
-El usuario necesita que en cada categoría (Niños, Adolescentes, Adultos) se soliciten tres datos:
-Nombre del equipo.
-Información de 5 jugadores (posición, fecha de nacimiento, número de identificación).
-Información del entrenador (nombre, experiencia).
+# Página de Categoría
+
+- El usuario necesita que en cada categoría (Niños, Adolescentes, Adultos) se soliciten tres datos:
+--Nombre del equipo.
+-- Información de 5 jugadores (posición, fecha de nacimiento, número de identificación).
+-- Información del entrenador (nombre, experiencia).
 Esta información debe guardarse en la base de datos y ser accesible únicamente para el usuario que la ingresó.
 También debe haber dos botones:
 "Inscripción por partido: $30,000", que debe redirigir a la Página de Pago.
