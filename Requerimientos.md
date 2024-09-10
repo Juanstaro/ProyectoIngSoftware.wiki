@@ -2,10 +2,10 @@
 
 ### Página de Creación de Cuenta
 
-El usuario solicita que la aplicación permita a los nuevos usuarios crear una cuenta ingresando un nombre y una clave numérica de 4 dígitos.
-Al hacer clic en el botón "Crear", la información debe ser almacenada en la base de datos para que el usuario pueda acceder en futuras sesiones con los mismos datos.
-La información asociada a cada usuario debe ser exclusiva para ese usuario.
-En caso de ingresar una clave incorrecta, el usuario no podrá acceder hasta que ingrese la clave correcta.
+- El usuario solicita que la aplicación permita a los nuevos usuarios crear una cuenta ingresando un nombre y una clave numérica de 4 dígitos.
+- Al hacer clic en el botón "Crear", la información debe ser almacenada en la base de datos para que el usuario pueda acceder en futuras sesiones con los mismos datos.
+- La información asociada a cada usuario debe ser exclusiva para ese usuario.
+- En caso de ingresar una clave incorrecta, el usuario no podrá acceder hasta que ingrese la clave correcta.
 Tras una creación de cuenta exitosa, el usuario debe ser redirigido a la Página 2.
 Página 2: Menú Principal
 
