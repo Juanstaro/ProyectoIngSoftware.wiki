@@ -47,33 +47,37 @@
 
 ### Página de Asistencias
 
--El usuario desea que esta página tenga el título "Asistencias" y muestre una tabla con la información de los equipos que han pagado, organizados por posición en la factura.
+- El usuario desea que esta página tenga el título "Asistencias" y muestre una tabla con la información de los equipos que han pagado, organizados por posición en la factura.
 - Cada fila (partido) debe ser un botón que redirige a la Página de Asistencia Partido.
 - Debe haber un botón "Partidos Jugados" que lleva a una tabla con el historial de partidos jugados.
 
 ### Página de Asistencia Partido
 
 - El usuario requiere que esta página muestre los dos equipos programados para jugar según la posición en la factura.
-Frente al nombre de cada equipo, debe haber una casilla que permita seleccionar "SI ASISTIÓ" con un clic y "NO ASISTIÓ" con un doble clic.
-El botón "Registrar" debe guardar la información en un archivo de texto y actualizar la Página de Asistencias en la sección de "Partidos Jugados".
-Página de Entrenamiento
+- Frente al nombre de cada equipo, debe haber una casilla que permita seleccionar "SI ASISTIÓ" con un clic y "NO ASISTIÓ" con un doble clic.
+- El botón "Registrar" debe guardar la información en un archivo de texto y actualizar la Página de Asistencias en la sección de "Partidos Jugados".
 
-El usuario solicita que esta página tenga el título "Entrenamiento" y los siguientes botones:
-"Niños", "Adolescentes", "Adultos".
-"Registro de Entrenamiento".
-"Salir", que regresa a la Página 2.
-Al seleccionar una categoría, debe generarse un archivo de texto con el nombre del usuario, un mensaje de asistencia al entrenamiento, junto con una fecha, hora y ubicación (información aleatoria).
-La información debe guardarse en la sección Registro de Entrenamiento y mostrarse en una tabla organizada por fechas.
-Requisitos No Funcionales
-Seguridad
+### Página de Entrenamiento
 
-El usuario requiere que la información del usuario sea segura y confidencial.
-Las claves numéricas de 4 dígitos deben estar cifradas en la base de datos.
-El acceso a la información debe estar restringido a usuarios autenticados.
-Persistencia de Datos
+- El usuario solicita que esta página tenga el título "Entrenamiento" y los siguientes botones:
+1. "Niños", "Adolescentes", "Adultos".
+2. "Registro de Entrenamiento".
+3. "Salir", que regresa a la Página 2.
+- Al seleccionar una categoría, debe generarse un archivo de texto con el nombre del usuario, un mensaje de asistencia al entrenamiento, junto con una fecha, hora y ubicación (información aleatoria).
+- La información debe guardarse en la sección Registro de Entrenamiento y mostrarse en una tabla organizada por fechas.
 
-La información debe ser almacenada en una base de datos en formato binario, garantizando su persistencia y disponibilidad.
-Usabilidad
+# Requisitos No Funcionales
+
+### Seguridad
+
+- El usuario requiere que la información del usuario sea segura y confidencial.
+- Las claves numéricas de 4 dígitos deben estar cifradas en la base de datos.
+
+### Persistencia de Datos
+
+- La información debe ser almacenada en una base de datos en formato binario, garantizando su persistencia y disponibilidad.
+
+### Usabilidad
 
 La interfaz debe ser intuitiva y fácil de navegar para los usuarios.
 Los botones y enlaces deben estar claramente etiquetados y ser fácilmente accesibles.
