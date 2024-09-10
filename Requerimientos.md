@@ -19,13 +19,12 @@
 - El botón "Salir" debe redirigir al usuario a la Página 2.
 - Los botones de categorías deben llevar al usuario a la Página de Categoría correspondiente.
 
-# Página de Categoría
+### Página de Categoría
 
 - El usuario necesita que en cada categoría (Niños, Adolescentes, Adultos) se soliciten tres datos:
 1. Nombre del equipo.
 2. Información de 5 jugadores (posición, fecha de nacimiento, número de identificación).
 3. Información del entrenador (nombre, experiencia).
-- Esta información debe guardarse en la base de datos y ser accesible únicamente para el usuario que la ingresó.
 - También debe haber dos botones:
 1. "Inscripción por partido: $30,000", que debe redirigir a la Página de Pago.
 2. "Cancelar", que regresa a la Página 2.
