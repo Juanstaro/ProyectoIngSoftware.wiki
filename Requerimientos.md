@@ -6,12 +6,14 @@
 - Al hacer clic en el botón "Crear", la información debe ser almacenada en la base de datos para que el usuario pueda acceder en futuras sesiones con los mismos datos.
 - La información asociada a cada usuario debe ser exclusiva para ese usuario.
 - En caso de ingresar una clave incorrecta, el usuario no podrá acceder hasta que ingrese la clave correcta.
-Tras una creación de cuenta exitosa, el usuario debe ser redirigido a la Página 2.
-Página 2: Menú Principal
+- Tras una creación de cuenta exitosa, el usuario debe ser redirigido a la Página 2.
 
-El usuario requiere que esta página contenga tres botones: "Entrenar", "Partidos", y "Asistencias".
-Al hacer clic en cualquiera de estos botones, el usuario debe ser redirigido a la página correspondiente.
-Página de Partidos
+### Página 2: Menú Principal
+
+- El usuario requiere que esta página contenga tres botones: "Entrenar", "Partidos", y "Asistencias".
+- Al hacer clic en cualquiera de estos botones, el usuario debe ser redirigido a la página correspondiente.
+
+### Página de Partidos
 
 El usuario desea que esta página tenga el título "Categorías" y presente cuatro botones: "Niños", "Adolescentes", "Adultos", y "Salir".
 El botón "Salir" debe redirigir al usuario a la Página 2.
