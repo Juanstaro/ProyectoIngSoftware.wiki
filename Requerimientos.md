@@ -8,17 +8,19 @@
 - Si la clave es incorrecta, el usuario no puede acceder hasta ingresar la clave correcta.
 - Tras la creación exitosa, el usuario es redirigido a la Página 2.
 
-## Página 2: Menú Principal
+### Página 2: Menú Principal
 
-Esta página presenta tres botones: "Entrenar", "Partidos", y "Asistencias".
-Al seleccionar cualquiera de los botones, el usuario es redirigido a la página correspondiente.
-Página de Partidos
+- Esta página presenta tres botones: "Entrenar", "Partidos", y "Asistencias".
+- Al seleccionar cualquiera de los botones, el usuario es redirigido a la página correspondiente.
 
-El título es "Categorías".
-Se presentan cuatro botones: "Niños", "Adolescentes", "Adultos", y "Salir".
-El botón "Salir" redirige a la Página 2.
-Los botones de categorías llevan a la Página de Categoría correspondiente.
-Página de Categoría
+### Página de Partidos
+
+- El título es "Categorías".
+- Se presentan cuatro botones: "Niños", "Adolescentes", "Adultos", y "Salir".
+- El botón "Salir" redirige a la Página 2.
+- Los botones de categorías llevan a la Página de Categoría correspondiente.
+
+### Página de Categoría
 
 El usuario debe ingresar:
 Nombre del equipo.
