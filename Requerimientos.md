@@ -22,14 +22,15 @@
 # Página de Categoría
 
 - El usuario necesita que en cada categoría (Niños, Adolescentes, Adultos) se soliciten tres datos:
---Nombre del equipo.
--- Información de 5 jugadores (posición, fecha de nacimiento, número de identificación).
--- Información del entrenador (nombre, experiencia).
-Esta información debe guardarse en la base de datos y ser accesible únicamente para el usuario que la ingresó.
-También debe haber dos botones:
-"Inscripción por partido: $30,000", que debe redirigir a la Página de Pago.
-"Cancelar", que regresa a la Página 2.
-Página de Pago
+1. Nombre del equipo.
+2. Información de 5 jugadores (posición, fecha de nacimiento, número de identificación).
+3. Información del entrenador (nombre, experiencia).
+- Esta información debe guardarse en la base de datos y ser accesible únicamente para el usuario que la ingresó.
+- También debe haber dos botones:
+1. "Inscripción por partido: $30,000", que debe redirigir a la Página de Pago.
+2. "Cancelar", que regresa a la Página 2.
+
+### Página de Pago
 
 El usuario solicita que se pidan los siguientes datos:
 Nombre completo.
