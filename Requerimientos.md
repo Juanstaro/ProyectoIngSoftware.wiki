@@ -32,26 +32,29 @@
 
 ### Página de Pago
 
-El usuario solicita que se pidan los siguientes datos:
-Nombre completo.
-Número de identificación.
-Número de celular.
-Los botones disponibles deben ser:
-"Pagar", que redirige a la Página de Facturación.
-"Cancelar", que regresa a la Página 2.
-Página de Facturación
+- El usuario solicita que se pidan los siguientes datos:
+1. Nombre completo.
+2. Número de identificación.
+3. Número de celular.
+- Los botones disponibles deben ser:
+1. "Pagar", que redirige a la Página de Facturación.
+2. "Cancelar", que regresa a la Página 2.
 
-El usuario requiere que se genere un archivo de factura con los datos del cliente (nombre, identificación, celular), junto con la fecha, hora, y un número de posición asignado para el partido.
-La factura debe incluir el nombre de la empresa "D Y J S.A.S." y un mensaje sobre la pérdida por W si el equipo no asiste completo.
-Al finalizar la facturación, el equipo registrado debe mostrarse automáticamente en la Página de Asistencias.
-Página de Asistencias
+### Página de Facturación
 
-El usuario desea que esta página tenga el título "Asistencias" y muestre una tabla con la información de los equipos que han pagado, organizados por posición en la factura.
-Cada fila (partido) debe ser un botón que redirige a la Página de Asistencia Partido.
-Debe haber un botón "Partidos Jugados" que lleva a una tabla con el historial de partidos jugados.
-Página de Asistencia Partido
+- El usuario requiere que se genere un archivo de factura con los datos del cliente (nombre, identificación, celular), junto con la fecha, hora, y un número de posición asignado para el partido.
+- La factura debe incluir el nombre de la empresa "D Y J S.A.S." y un mensaje sobre la pérdida por W si el equipo no asiste completo.
+- Al finalizar la facturación, el equipo registrado debe mostrarse automáticamente en la Página de Asistencias.
 
-El usuario requiere que esta página muestre los dos equipos programados para jugar según la posición en la factura.
+### Página de Asistencias
+
+-El usuario desea que esta página tenga el título "Asistencias" y muestre una tabla con la información de los equipos que han pagado, organizados por posición en la factura.
+- Cada fila (partido) debe ser un botón que redirige a la Página de Asistencia Partido.
+- Debe haber un botón "Partidos Jugados" que lleva a una tabla con el historial de partidos jugados.
+
+### Página de Asistencia Partido
+
+- El usuario requiere que esta página muestre los dos equipos programados para jugar según la posición en la factura.
 Frente al nombre de cada equipo, debe haber una casilla que permita seleccionar "SI ASISTIÓ" con un clic y "NO ASISTIÓ" con un doble clic.
 El botón "Registrar" debe guardar la información en un archivo de texto y actualizar la Página de Asistencias en la sección de "Partidos Jugados".
 Página de Entrenamiento
