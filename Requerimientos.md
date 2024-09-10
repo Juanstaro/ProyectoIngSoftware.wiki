@@ -79,17 +79,14 @@
 
 ### Usabilidad
 
-La interfaz debe ser intuitiva y fácil de navegar para los usuarios.
-Los botones y enlaces deben estar claramente etiquetados y ser fácilmente accesibles.
-Rendimiento
+- La interfaz debe ser intuitiva y fácil de navegar para los usuarios.
+- Los botones y enlaces deben estar claramente etiquetados y ser fácilmente accesibles.
 
-La aplicación debe cargarse rápidamente y responder de manera eficiente a las acciones del usuario.
-La generación de archivos y el procesamiento de datos deben realizarse en un tiempo razonable.
-Compatibilidad
+### Rendimiento
 
-La aplicación debe ser compatible con los principales navegadores web (Chrome, Firefox, Safari, Edge).
-Debe ser accesible en dispositivos móviles y de escritorio.
-Mantenimiento
+- La aplicación debe cargarse rápidamente y responder de manera eficiente a las acciones del usuario.
+- La generación de archivos y el procesamiento de datos deben realizarse en un tiempo razonable.
 
-El código debe estar bien documentado para facilitar futuras actualizaciones y mantenimientos.
-La aplicación debe ser fácil de actualizar y depurar.
+### Compatibilidad
+
+- La aplicación debe ser compatible con los principales navegadores web (Chrome, Firefox, Edge).
