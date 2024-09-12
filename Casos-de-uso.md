@@ -1,12 +1,12 @@
 | Codigo | Nombre corto | Prioridad |
 |------------------|--------------|---------------------|
-|[CU01](cu01-Opcion-de-Inicio) | Opción de inicio | Media |
-|CU02 | (cu02-Ingreso-del-jugador) | Ingreso del jugador: Verificación de credenciales |
-|CU03 | (cu01Registro de nuevos jugadores y   clasificación por edad |
-|CU04 | (cu01Página Principal del Jugador:   Acceso a entrenamientos y partidos |
-|CU05 | (cu01Programar entrenamientos:   Selección de fecha y agendamiento |
-|CU06 | (cu01Lista de entrenamientos   programados por el jugador |
-|CU07 | (cu01Programar partidos: Selección de   fecha y agendamiento |
+|[CU01]|(cu01-Opcion-de-Inicio) | Opción de inicio | Media |
+|[CU02] | (cu02-Ingreso-del-jugador) | Ingreso del jugador: Verificación de credenciales |
+|[CU03] | (cu01Registro de nuevos jugadores y   clasificación por edad |
+|[CU04] | (cu01Página Principal del Jugador:   Acceso a entrenamientos y partidos |
+|[CU05] | (cu01Programar entrenamientos:   Selección de fecha y agendamiento |
+|[CU06] | (cu01Lista de entrenamientos   programados por el jugador |
+|[CU07] | (cu01Programar partidos: Selección de   fecha y agendamiento |
 |CU08 | (Lista de partidos programados   por el jugador |
 |CU09 | (Alertas del sistema para el   jugador |
 |CU10 | (Página Principal del Entrenador:   Gestión de entrenamientos, partidos y jugadores |
