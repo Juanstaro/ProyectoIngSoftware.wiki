@@ -3,7 +3,7 @@ Campo | Información
 -- | --
 Autor | Diego/ Juan
 Nombre | Opciones de inicio
-Descripción | ElPresentar al jugador dos opciones principales: "Ingresar" o "Registrarse". Si ya tienes una cuenta, puedes iniciar
+Descripción | Presentar al jugador dos opciones principales: "Ingresar" o "Registrarse". Si ya tienes una cuenta, puedes iniciar
 sesión; si eres nuevo, puedes crear una cuenta para empezar a disfrutar de las funcionalidades.
 Datos salida | N/A
 Actor | Administrador - Votante
