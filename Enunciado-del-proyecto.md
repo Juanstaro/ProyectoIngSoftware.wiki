@@ -2,6 +2,7 @@ Este proyecto tiene como propósito desarrollar una plataforma web robusta para 
 
 Por otro lado los entrenadores contarán con una interfaz que les permitirá gestionar de manera eficiente los entrenamientos y partidos, visualizar la lista de jugadores y sus categorías, registrar y gestionar los pagos, y llevar un control detallado de la asistencia a cada evento. Además, tendrán la capacidad de modificar las fechas de los entrenamientos y partidos ya programados. El sistema también ofrecerá un historial detallado de las asistencias, permitiendo al entrenador realizar un seguimiento del rendimiento y participación de cada jugador, optimizando así la organización y gestión del equipo.
 
+
 Con toda esta información, El club de futbol busca que el sistema se desarrolle de la siguiente forma:
 
 - Busca facilitar que los jugadores se registren con un formulario de información personal y clave numérica de 4 caracteres.
