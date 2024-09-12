@@ -1,5 +1,5 @@
 
-![proy](https://github.com/user-attachments/assets/bb51a184-ef1c-4409-b02e-eefac40a44ec)
+![PROYT](https://github.com/user-attachments/assets/a47c5d8d-1c24-494f-ac60-277404758d79)
 
 
 
