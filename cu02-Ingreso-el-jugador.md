@@ -1,0 +1,1 @@
+Ingreso del jugador: Verificación de credenciales
