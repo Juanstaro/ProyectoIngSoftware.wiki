@@ -16,4 +16,11 @@
 |[CU014](cu014-Lista-de-partidos) | Lista de partidos del entrenador | Medio |
 |[CU015](cu015-Detalles-de-partidos) | Detalles de partidos seleccionados por el entrenador | Medio |
 |[CU016](cu016-Creación-de-nuevos-partidos) | Creación de nuevos partidos por el entrenador | Medio |
+|[CU017](cu017-Lista-de-jugadores-del-club) | Lista de jugadores del club: Estado de suscripción | Medio |
+|[CU018](cu018-Registro-de-pagos-de-jugadores) | Registro de pagos de jugadores | Medio |
+|[CU019](cu019-Asistencia-a-entrenamientos) | Asistencia a entrenamientos: Lista y detalles | Medio |
+|[CU020](cu020-Detalles-de-asistencia-a-entrenamientos) | Detalles de asistencia a entrenamientos | Medio |
+|[CU021](cu021-Asistencia-a-partidos) | Asistencia a partidos: Lista y detalles | Medio |
+|[CU022](cu022-Detalles-de-asistencia-a-partidos) | Detalles de asistencia a partidos | Medio |
+
 
