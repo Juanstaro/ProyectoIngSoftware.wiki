@@ -97,8 +97,7 @@ RQ-08 | contará   con una sección específica para registrar y gestionar los p
 RQ-09 | Tendrá   acceso a un historial detallado de las asistencias de los jugadores en   entrenamientos y partidos,, lo que facilitará la organización y seguimiento   de los jugadores | Entrenador | Diego/   Juan
 RQ-10 | Podra   visualizar la participación de los jugadores en los entrenamientos y   partidos, permitiéndole monitorear y evaluar mejor el rendimiento de cada   uno. | Entrenador | Diego/   Juan
 RQ-11 | Podrá   modificar la fecha de entrenamientos y partidos previamente programados. | Entrenador | Diego/   Juan
-RQ-12 | El   sistema debe ser capaz de soportar un número creciente de usuarios   (entrenadores y jugadores) sin comprometer el rendimiento, permitiendo la   gestión simultánea de múltiples equipos, entrenamientos y partidos. | Administrador | Diego/   Juan
-RQ-13 | La   plataforma debe garantizar que las modificaciones realizadas por el   entrenador, se reflejen en menos de 2 segundos para todos los usuarios,   asegurando una experiencia rápida y eficiente. | Administrador | Diego/   Juan
+RQ-12 | La   plataforma debe garantizar que las modificaciones realizadas por el   entrenador, se reflejen en menos de 2 segundos para todos los usuarios,   asegurando una experiencia rápida y eficiente. | Administrador | Diego/   Juan
 
 
 
