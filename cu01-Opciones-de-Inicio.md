@@ -1,7 +1,7 @@
 
 Campo | Información
 -- | --
-Autor | @Vinni
+Autor | Diego/ Juan
 Nombre | Iniciar sesion
 Descripción | El Administrador y el votante deben iniciar sesión. El administrador con un nombre de usuario y contraseña asignados y posteriormente acceder a las funcionalidades. El Votantes se autentican usando únicamente su código de estudiante y código aleatorio.
 Datos salida | N/A
