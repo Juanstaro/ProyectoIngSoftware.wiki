@@ -113,13 +113,12 @@ td
 
 CONCEPTO | DESCRIPCION | OBSERVACIONES
 -- | -- | --
-USUARIOS | Representa Cuenta del sistema para jugadores o Entrenador, con roles definidos.. |  
-JUGADORES | Representa Participante registrado en el equipo.  |  
-ENTRENADORES | Representa Persona responsable de dirigir un equipo. |  
+USUARIOS JUGADORES | Representa Cuenta del sistema para jugadores |  
+USUARIOS ENTRENADORES | Representa Cuenta del sistema para entrenadores. |  
 PARTIDOS | Representa Competición en la que participa el equipo, con contrincante y resultado. |  
 ENTRENAMIENTOS | Representa Sesión de preparación programada para los jugadores de un equipo en fechas específicos. |  
 ASISTENCIAS | Representa Registro de la presencia de jugadores en entrenamientos o partidos. |  
-PAGOS | Representa Registro de los pagos realizados por los jugadores, fecha y monto. |   
+REGISTROS PAGOS | Representa Registro de los pagos realizados por los jugadores, fecha y monto. |   
 JUGADOR-PAGOS | Un jugador puede realizar varios   pagos. | 
 JUGADOR-ASISTENCIAS | Un jugador puede tener muchas asistencias registradas en entrenamientos o partidos. |
 PARTIDOS-ASISTENCIAS | Un partido puede tener muchas asistencias registradas de jugadores que participaron. | 
