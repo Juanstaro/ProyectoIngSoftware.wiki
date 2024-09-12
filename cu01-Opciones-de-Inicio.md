@@ -2,8 +2,9 @@
 Campo | Información
 -- | --
 Autor | Diego/ Juan
-Nombre | Iniciar sesion
-Descripción | El Administrador y el votante deben iniciar sesión. El administrador con un nombre de usuario y contraseña asignados y posteriormente acceder a las funcionalidades. El Votantes se autentican usando únicamente su código de estudiante y código aleatorio.
+Nombre | Opciones de inicio
+Descripción | ElPresentar al jugador dos opciones principales: "Ingresar" o "Registrarse". Si ya tienes una cuenta, puedes iniciar
+sesión; si eres nuevo, puedes crear una cuenta para empezar a disfrutar de las funcionalidades.
 Datos salida | N/A
 Actor | Administrador - Votante
 Requerimiento base | RQ 1
