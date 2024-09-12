@@ -118,15 +118,13 @@ USUARIOS ENTRENADORES | Representa Cuenta del sistema para entrenadores. |  
 PARTIDOS | Representa Competición en la que participa el equipo, con contrincante y resultado. |  
 ENTRENAMIENTOS | Representa Sesión de preparación programada para los jugadores de un equipo en fechas específicos. |  
 ASISTENCIAS | Representa Registro de la presencia de jugadores en entrenamientos o partidos. |  
-REGISTROS PAGOS | Representa Registro de los pagos realizados por los jugadores, fecha y monto. |   
-JUGADOR-PAGOS | Un jugador puede realizar varios   pagos. | 
-JUGADOR-ASISTENCIAS | Un jugador puede tener muchas asistencias registradas en entrenamientos o partidos. |
-PARTIDOS-ASISTENCIAS | Un partido puede tener muchas asistencias registradas de jugadores que participaron. | 
-ENTRENAMIENTOS-ASISTENCIAS | Un entrenamiento puede tener muchas asistencias de jugadores. | 
-USUARIOS-PARTIDOS | Un usuario puede consultar los partidos en los que ha sido registrado. |
-USUARIOS-ENTRENAMIENTOS | Un usuario puede consultar los entrenamientos en los que está inscrito. | 
-USUARIOS-ASISTENCIAS | Un usuario puede consultar los entrenamientos en los que está inscrito. | 
-USUARIOS-PAGOS | Un usuario puede registrar el pago de muchos jugadores | 
+REGISTRO DE PAGOS | Representa los Registro de los pagos realizados por los jugadores a su entrenador en efectivo. |   
+USUARIOS JUGADORES-PARTIDOS | relaciona al jugador con sus partidos  |
+USUARIOS JUGADORES-ENTRENAMIENTOS | relaciona al jugador con sus entrenamientos  |
+USUARIOS ENTRENADORES-PARTIDOS | Un usuario puede consultar los partidos en los que ha sido registrado. |
+USUARIOS ENTRENADORES-ENTRENAMIENTOS | Un usuario puede consultar los entrenamientos en los que está inscrito. | 
+USUARIOS ENTRENADORES-ASISTENCIAS | Un usuario puede consultar los entrenamientos en los que está inscrito. | 
+USUARIOS ENTRENADORES-REGISTRO DE PAGOS | Un usuario puede registrar el pago de muchos jugadores | 
 
 </body>
 
