@@ -114,8 +114,8 @@ CONCEPTO | DESCRIPCION | OBSERVACIONES
 -- | -- | --
 USUARIOS | Representa Cuenta del sistema para jugadores o Entrenador, con roles definidos.. |  
 EQUIPOS | Representa Conjunto de jugadores pertenecientes a una categoría específica, con un entrenador asignado. |  
-JUGADORES | Representa Participante registrado en el equipo.  |  
-ENTRENADORES | Representa Persona responsable de dirigir un equipo. |  
+JUGADOR | Representa Participante registrado en el equipo.  |  
+ENTRENADOR | Representa Persona responsable de dirigir un equipo. |  
 PARTIDOS | Representa Competición en la que participa el equipo, con contrincante y resultado. |  
 ENTRENAMIENTOS | Representa Sesión de preparación programada para los jugadores de un equipo en fechas específicos. |  
 ASISTENCIAS | Representa Registro de la presencia de jugadores en entrenamientos o partidos. |  
