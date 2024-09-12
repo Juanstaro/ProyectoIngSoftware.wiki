@@ -1,6 +1,3 @@
-Ingreso del jugador: Verificación de credenciales
-
-
 Campo | Información
 -- | --
 Autor | Diego/ Juan
