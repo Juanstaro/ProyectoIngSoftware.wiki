@@ -112,30 +112,24 @@ td
 
 CONCEPTO | DESCRIPCION | OBSERVACIONES
 -- | -- | --
-USUARIOS | Representa Cuenta del sistema para jugadores o administradores, con roles definidos.. |  
-EQUIPOS | Representa Conjunto de jugadores   pertenecientes a una categoría específica, con un entrenador asignado. |  
-JUGADORES | Representa Participante registrado en   el equipo, con datos personales y posición en el equipo. |  
-ENTRENADORES | Representa Persona responsable de   dirigir un equipo. |  
-PARTIDOS | Representa Competición en la que   participa el equipo, con contrincante y resultado. |  
-ENTRENAMIENTOS | Representa Sesión de preparación   programada para los jugadores de un equipo en fechas y horarios específicos. |  
-ASISTENCIAS | Representa Registro de la presencia   de jugadores en entrenamientos o partidos. |  
-PAGOS | Representa Registro de los pagos   realizados por los jugadores, con monto, fecha y estado. |  
-EQUIPOS-PARTIDOS | Un equipo tiene varios jugadores, un   jugador pertenece a un solo equipo. | 1-N
-EQUIPOS-ENTRENADORES | Un equipo tiene un solo entrenador   asignado. | 1-1
-EQUIPOS-PAGOS | Un equipo puede tener muchos pagos   asociados, realizados por sus jugadores. | 1-N
-EQUIPOS-JUGADORES | Un equipo puede tener muchos   jugadores, y cada jugador pertenece a un solo equipo. | 1-N
-EQUIPO-ENTRENAMIENTOS | Un equipo puede tener varios   entrenamientos programados. | 1-N
-JUGADORES-PAGOS | Un jugador puede realizar varios   pagos. | 1-N
-JUGADORES-ASISTENCIAS | Un jugador puede tener muchas   asistencias registradas en entrenamientos o partidos. | 1-N
-PARTIDOS-ASISTENCIAS | Un partido puede tener muchas   asistencias registradas de jugadores que participaron. | 1-N
-ENTRENAMIENTOS-ASISTENCIAS | Un entrenamiento puede tener muchas   asistencias de jugadores. | 1-N
-USUARIOS-EQUIPOS | Un usuario puede gestionar varios   equipos. Los jugadores consultan su equipo a través de su cuenta. | 1-N
-USUARIOS-PARTIDOS | Un usuario puede consultar los   partidos en los que ha sido registrado. | 1-N
-USUARIOS-ENTRENAMIENTOS | Un usuario puede consultar los   entrenamientos en los que está inscrito. | 1-N
-USUARIOS-ASISTENCIAS | Un usuario puede consultar los   entrenamientos en los que está inscrito. | 1-N
-USUARIOS-PAGOS | Un usuario puede consultar y realizar   varios pagos relacionados a su equipo. | 1-N
-
-
+USUARIOS | Representa Cuenta del sistema para jugadores o Entrenador, con roles definidos.. |  
+EQUIPOS | Representa Conjunto de jugadores pertenecientes a una categoría específica, con un entrenador asignado. |  
+JUGADORES | Representa Participante registrado en el equipo.  |  
+ENTRENADORES | Representa Persona responsable de dirigir un equipo. |  
+PARTIDOS | Representa Competición en la que participa el equipo, con contrincante y resultado. |  
+ENTRENAMIENTOS | Representa Sesión de preparación programada para los jugadores de un equipo en fechas específicos. |  
+ASISTENCIAS | Representa Registro de la presencia de jugadores en entrenamientos o partidos. |  
+PAGOS | Representa Registro de los pagos realizados por los jugadores, fecha y monto. |  
+EQUIPOS-PARTIDOS | Un equipo tiene varios jugadores, un jugador pertenece a un solo equipo. | 
+EQUIPOS-ENTRENADORES | Un equipo tiene un solo entrenador asignado. |  
+JUGADORES-PAGOS | Un jugador puede realizar varios   pagos. | 
+JUGADORES-ASISTENCIAS | Un jugador puede tener muchas asistencias registradas en entrenamientos o partidos. |
+PARTIDOS-ASISTENCIAS | Un partido puede tener muchas asistencias registradas de jugadores que participaron. | 
+ENTRENAMIENTOS-ASISTENCIAS | Un entrenamiento puede tener muchas asistencias de jugadores. | 
+USUARIOS-PARTIDOS | Un usuario puede consultar los partidos en los que ha sido registrado. |
+USUARIOS-ENTRENAMIENTOS | Un usuario puede consultar los entrenamientos en los que está inscrito. | 
+USUARIOS-ASISTENCIAS | Un usuario puede consultar los entrenamientos en los que está inscrito. | 
+USUARIOS-PAGOS | Un usuario puede registrar el pago de muchos jugadores | 
 
 </body>
 
