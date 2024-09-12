@@ -5,8 +5,9 @@ Autor | Diego/ Juan
 Nombre | Opciones de inicio
 Descripción | Presentar al jugador dos opciones principales: "Ingresar" o "Registrarse". Si ya tienes una cuenta, puedes iniciar sesión. Si eres nuevo, puedes crear una cuenta para empezar a disfrutar de las funcionalidades.
 Datos salida | N/A
-Actor | Administrador - Votante
-Requerimiento base | RQ 1
-Precondiciones | El administrador recibirá sus datos de ingreso vía correo. El Votante usa su código único asignado en la entidad educativa y un código enviado por correo.
-Postcondiciones | Acceso a las pantallas seguras
+Actor | Jugador/Entrenador
+Requerimiento base | RQ-01
+Precondiciones | El usuario debe tener una cuenta creada si selecciona ingresar o si no cuenta con una seleccionar la opción de Registrarse para poder crear una.
+Postcondiciones | El usuario accede a la pagina principal con su interfaz de usuario designada
 Mockup |  
+![image](https://github.com/user-attachments/assets/41c76f66-0fac-44d2-8bc4-58ccfe37e81c)
