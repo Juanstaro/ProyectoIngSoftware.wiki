@@ -119,12 +119,12 @@ PARTIDOS | Representa Competición en la que participa el equipo, con contrincan
 ENTRENAMIENTOS | Representa Sesión de preparación programada para los jugadores de un equipo en fechas específicos. |  
 ASISTENCIAS | Representa Registro de la presencia de jugadores en entrenamientos o partidos. |  
 REGISTRO DE PAGOS | Representa los Registro de los pagos realizados por los jugadores a su entrenador en efectivo. |   
-USUARIOS JUGADORES-PARTIDOS | relaciona al jugador con sus partidos  |
-USUARIOS JUGADORES-ENTRENAMIENTOS | relaciona al jugador con sus entrenamientos  |
-USUARIOS ENTRENADORES-PARTIDOS | Un usuario puede consultar los partidos en los que ha sido registrado. |
-USUARIOS ENTRENADORES-ENTRENAMIENTOS | Un usuario puede consultar los entrenamientos en los que está inscrito. | 
-USUARIOS ENTRENADORES-ASISTENCIAS | Un usuario puede consultar los entrenamientos en los que está inscrito. | 
-USUARIOS ENTRENADORES-REGISTRO DE PAGOS | Un usuario puede registrar el pago de muchos jugadores | 
+USUARIOS JUGADORES-PARTIDOS | relaciona al jugador con sus partidos.  |
+USUARIOS JUGADORES-ENTRENAMIENTOS | relaciona al jugador con sus entrenamientos.  |
+USUARIOS ENTRENADORES-PARTIDOS | Relaciona al entrenador con los partidos de los jugadores. |
+USUARIOS ENTRENADORES-ENTRENAMIENTOS | Relaciona al entrenador con los entrenamientos de los jugadores. | 
+USUARIOS ENTRENADORES-ASISTENCIAS | Relaciona al entrenador con las asistencias de los jugadores. | 
+USUARIOS ENTRENADORES-REGISTRO DE PAGOS | Relaciona al entrenador registrando los pagos de los jugadores. | 
 
 </body>
 
