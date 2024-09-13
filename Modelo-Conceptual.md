@@ -115,7 +115,7 @@ CONCEPTO | DESCRIPCION | OBSERVACIONES
 -- | -- | --
 USUARIOS JUGADORES | Representa Cuenta del sistema para jugadores |  
 USUARIOS ENTRENADORES | Representa Cuenta del sistema para entrenadores. |  
-PARTIDOS | Representa Competición en la que participa el equipo, con contrincante y resultado. |  
+PARTIDOS | Representa Competición en la que participa el equipo, con contrincante. |  
 ENTRENAMIENTOS | Representa Sesión de preparación programada para los jugadores de un equipo en fechas específicos. |  
 ASISTENCIAS | Representa Registro de la presencia de jugadores en entrenamientos o partidos. |  
 REGISTRO DE PAGOS | Representa los Registro de los pagos realizados por los jugadores a su entrenador en efectivo. |   
