@@ -125,6 +125,7 @@ USUARIOS ENTRENADORES-PARTIDOS | Relaciona al entrenador con los partidos de los
 USUARIOS ENTRENADORES-ENTRENAMIENTOS | Relaciona al entrenador con los entrenamientos de los jugadores. | 
 USUARIOS ENTRENADORES-ASISTENCIAS | Relaciona al entrenador con las asistencias de los jugadores. | 
 USUARIOS ENTRENADORES-REGISTRO DE PAGOS | Relaciona al entrenador registrando los pagos de los jugadores. | 
+USUARIOS ENTRENADORES-USUARIOS JUGADORES | Relaciona al entrenador con los jugadores |
 
 </body>
 
