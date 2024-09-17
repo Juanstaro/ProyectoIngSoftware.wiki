@@ -14,6 +14,6 @@ Mockup |  ![image](https://github.com/user-attachments/assets/41c76f66-0fac-44d
 
 Actor | Sistema
 -- | --
-Hace click sobre la opcion ingresar o registrarse |  2. Se consulta en la persistencia los datos del álbum
-la pagina redirige al usuario al sitio correspondiente  | 3. Se carga en la pantalla la información del álbum y sus canciones
+El usuario inicia desde la pagina principal del website |  Hace click sobre la opcion ingresar o registrarse
+la pagina redirige al usuario al sitio correspondiente  | 
 
