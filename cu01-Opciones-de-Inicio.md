@@ -15,5 +15,5 @@ Mockup |  ![image](https://github.com/user-attachments/assets/41c76f66-0fac-44d
 Actor | Sistema
 -- | --
 El usuario inicia desde la pagina principal del website |  Hace click sobre la opcion ingresar o registrarse
-la pagina redirige al usuario al sitio correspondiente  
+la pagina redirige al usuario al sitio correspondiente  |
 
