@@ -14,6 +14,6 @@ Mockup |  ![image](https://github.com/user-attachments/assets/41c76f66-0fac-44d
 
 Actor | Sistema
 -- | --
-1 Hace click sobre el nombre del álbum |  2. Se consulta en la persistencia los datos del álbum
+1. Hace click sobre el nombre del álbum |  2. Se consulta en la persistencia los datos del álbum
 4  | 3. Se carga en la pantalla la información del álbum y sus canciones
 
