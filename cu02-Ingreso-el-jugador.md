@@ -20,5 +20,7 @@ Mockup |  ![image](https://github.com/user-attachments/assets/87a2d5ac-cc51-4aa
 
 Actor | Sistema
 -- | --
-1) Si el usuario selecciona la opción de ingresar lo lleva a una pagina con los campos para digitar usuario y contraseña |  2) El usuario digita el usuario y su contraseña correspondientes
+1) Si el usuario selecciona la opción de ingresar lo lleva a una pagina con los campos para digitar usuario y contraseña | 2) El usuario digita el usuario y su contraseña correspondientes
 3) la pagina redirige al usuario al menú principal  | 
+
+
