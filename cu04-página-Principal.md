@@ -9,3 +9,12 @@ Requerimiento base | RQ-03
 Precondiciones | El usuario debió acceder con credenciales validas en la pagina de ingreso.
 Postcondiciones | N/A
 Mockup |  ![image](https://github.com/user-attachments/assets/e2743b1d-efa3-47be-91c3-525b38dfadf7)
+
+# Flujo
+
+***
+
+
+Actor | Sistema
+-- | --
+1 Una vez en el menú principal el usuario lleva el cursor a las opciones mostradas en la parte superior | 2 Se despliega un menú dando al usuario la opción a elegir
