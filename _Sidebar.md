@@ -16,5 +16,8 @@
 **Diseño UML de la solución**
 
 * [Diseño UML de la solución](https://github.com/Juanstaro/ProyectoIngSoftware/wiki/Dise%C3%B1o-UML-de-la-soluci%C3%B3n)
+* [Diagrama de casos de uso](https://github.com/Juanstaro/ProyectoIngSoftware/wiki/Dise%C3%B1o-UML-de-la-soluci%C3%B3n)
+* [Diagrama de clases](https://github.com/Juanstaro/ProyectoIngSoftware/wiki/Dise%C3%B1o-UML-de-la-soluci%C3%B3n)
+
 
 ***
