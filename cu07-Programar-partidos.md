@@ -1,7 +1,7 @@
 Campo | Información
 -- | --
 Autor | Diego/ Juan
-Nombre | Programar partidos: Selección de fecha y agendamiento
+Nombre | Programar partidos
 Descripción | Permitir programar partidos Habilitar al jugador para seleccionar una fecha en el calendario y programar un partido en su categoría correspondiente. Después de seleccionar la fecha, ofrecer un botón "Agendar" para registrar el partido y un botón "Volver" para regresar a la página principal.
 Datos salida | Al programar un partido se informa al jugador que su asistencia al partido ha sido programada exitosamente.
 Actor | Jugador
