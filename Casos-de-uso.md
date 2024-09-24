@@ -1,7 +1,7 @@
 | Código | Nombre corto | Prioridad |
 |------------------------------|------------------|----------------|
 |[CU01](cu01-Seleccionar-opción-de-inicio) | Seleccionar opción de inicio | Medio |
-|[CU02](cu02-Ingreso-el-jugador) | Verificar credenciales de jugador o entrenador | alto |
+|[CU02](cu02-Verificar-credenciales-de-jugador-o-entrenador) | Verificar credenciales de jugador o entrenador | alto |
 |[CU03](cu03-Registro) | Registrar nuevos jugadores y clasificar por edad | Medio |
 |[CU04](cu04-página-Principal) | Acceder a entrenamientos y partidos del jugador | Medio |
 |[CU05](cu05-Programar-entrenamientos) | Programar entrenamientos | Medio |
