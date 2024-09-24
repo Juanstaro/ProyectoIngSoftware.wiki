@@ -1,7 +1,7 @@
 Campo | Información
 -- | --
 Autor | Diego/ Juan
-Nombre | Detalles de entrenamientos seleccionados por el entrenador
+Nombre | Ver detalles de entrenamientos seleccionados por el entrenador
 Descripción | Mostrar los detalles de entrenamientos seleccionados Mostrar una lista de los jugadores inscritos en un entrenamiento, con su nombre y categoría. Incluir un botón "Volver" para regresar a la página principal.
 Actor | Entrenador
 Requerimiento base | RQ-10
