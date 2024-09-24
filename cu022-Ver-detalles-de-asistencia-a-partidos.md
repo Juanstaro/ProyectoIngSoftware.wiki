@@ -1,7 +1,7 @@
 Campo | Información
 -- | --
 Autor | Diego/ Juan
-Nombre | Detalles de asistencia a partidos
+Nombre | Ver detalles de asistencia a partidos
 Descripción | Mostrar los detalles de asistencia a partidos Presentar los nombres de los jugadores que asistirán al partido y su estado de asistencia (verde si asisten, rojo si no).
 Actor | Entrenador
 Requerimiento base | RQ-10
