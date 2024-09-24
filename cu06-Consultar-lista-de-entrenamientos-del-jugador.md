@@ -1,7 +1,7 @@
 Campo | Información
 -- | --
 Autor | Diego/ Juan
-Nombre | Lista de entrenamientos programados por el jugador
+Nombre | Consultar lista de entrenamientos del jugador
 Descripción | Mostrar la lista de entrenamientos del jugador Presentar una lista de los entrenamientos programados por el jugador, incluyendo fechas y categorías. Incluir un botón "Volver" para regresar a la página principal.
 Datos salida | Al ingresar se muestra la lista de los entrenamientos previamente programados por el jugador.
 Actor | Jugador
