@@ -1,7 +1,7 @@
 Campo | Información
 -- | --
 Autor | Diego/ Juan
-Nombre | Detalles de partidos seleccionados por el entrenador
+Nombre | Ver detalles de partidos seleccionados por el entrenador
 Descripción | Mostrar los detalles de partidos seleccionados Mostrar los jugadores inscritos en un partido, con su nombre y categoría. Incluir un botón "Volver" para regresar a la página principal.
 Actor | Entrenador
 Requerimiento base | RQ-10
