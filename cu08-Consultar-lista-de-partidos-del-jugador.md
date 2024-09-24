@@ -1,7 +1,7 @@
 Campo | Información
 -- | --
 Autor | Diego/ Juan
-Nombre | Lista de partidos programados por el jugador
+Nombre | Consultar lista de partidos del jugador
 Descripción | Mostrar la lista de partidos del jugador Presentar una lista de los partidos programados por el jugador, mostrando fechas y categorías. Incluir un botón "Volver" para regresar a la página principal.
 Datos salida | Se muestra la lista de partidos agendados previamente por el jugador.
 Actor | Jugador
