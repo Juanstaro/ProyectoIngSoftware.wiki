@@ -82,9 +82,6 @@ Se pueden registrar pagos y asistencias correctamente.
 Este plan de pruebas proporciona una guía estructurada para evaluar el sistema de gestión de asistencias y pagos. Los resultados de las pruebas se utilizarán para mejorar y garantizar la calidad del producto final.
 
 
-| Fecha | Versión | Autor | Organización | Descripción |
-| Fecha | Versión | Autor | Organización | Descripción |
-| Fecha | Versión | Autor | Organización | Descripción |
 
 
 
