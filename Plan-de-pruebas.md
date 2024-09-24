@@ -1,33 +1,33 @@
 
 # 1. Introducción
 
-El presente documento describe el plan de pruebas para el sistema de gestión de asistencias y pagos en la Escuela de Fútbol. Este sistema tiene como objetivo optimizar la gestión interna del club, facilitando el registro de pagos de los jugadores y la toma de asistencia en entrenamientos y partidos.
+> El presente documento describe el plan de pruebas para el sistema de gestión de asistencias y pagos en la Escuela de Fútbol. Este sistema tiene como objetivo optimizar la gestión interna del club, facilitando el registro de pagos de los jugadores y la toma de asistencia en entrenamientos y partidos.
 
 # 2. Objetivos del Plan de Pruebas
 
-Validar el correcto funcionamiento de todas las funcionalidades del sistema.
+> Validar el correcto funcionamiento de todas las funcionalidades del sistema.
 Asegurar que los usuarios (jugadores y entrenadores) puedan realizar las acciones previstas en el sistema.
 Identificar y corregir errores antes de la implementación final.
 
 # 3. Alcance
 
-Este plan de pruebas abarca las siguientes áreas:
+> Este plan de pruebas abarca las siguientes áreas:
 
-Registro y autenticación de usuarios.
-Gestión de entrenamientos.
-Gestión de partidos.
-Registro y gestión de pagos.
-Sistema de alertas.
+* Registro y autenticación de usuarios.
+* Gestión de entrenamientos.
+* Gestión de partidos.
+* Registro y gestión de pagos.
+* Sistema de alertas.
 
 # 4. Metodología
 
-Se emplearán pruebas funcionales para evaluar cada uno de los casos de uso definidos. Cada prueba se documentará y se informará sobre los resultados obtenidos.
+> Se emplearán pruebas funcionales para evaluar cada uno de los casos de uso definidos. Cada prueba se documentará y se informará sobre los resultados obtenidos.
 
 # 5. Casos de Uso y Pruebas
 
 ## 5.1. Casos de Uso
 
-Los casos de uso que serán evaluados durante las pruebas son los siguientes:
+> Los casos de uso que serán evaluados durante las pruebas son los siguientes:
 
 1. Configurar opciones de inicio
 1. Verificar credenciales de jugador o entrenador
@@ -67,15 +67,15 @@ Historial de versiones
 
 # 6. Criterios de Éxito
 
-El sistema se considerará exitoso si:
+> El sistema se considerará exitoso si:
 
-Todos los casos de uso pasan las pruebas sin errores críticos.
+> Todos los casos de uso pasan las pruebas sin errores críticos.
 Los usuarios pueden acceder y utilizar el sistema según lo previsto.
 Se pueden registrar pagos y asistencias correctamente.
 
 # 7. Conclusiones
 
-Este plan de pruebas proporciona una guía estructurada para evaluar el sistema de gestión de asistencias y pagos. Los resultados de las pruebas se utilizarán para mejorar y garantizar la calidad del producto final.
+> Este plan de pruebas proporciona una guía estructurada para evaluar el sistema de gestión de asistencias y pagos. Los resultados de las pruebas se utilizarán para mejorar y garantizar la calidad del producto final.
 
 
 
