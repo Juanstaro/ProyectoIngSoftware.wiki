@@ -1,7 +1,7 @@
 Campo | Información
 -- | --
 Autor | Diego/ Juan
-Nombre | Detalles de asistencia a entrenamientos
+Nombre | Ver detalles de asistencia a entrenamientos
 Descripción | Mostrar los detalles de asistencia a entrenamientos Mostrar los nombres de los jugadores y su estado de asistencia (verde si asisten, rojo si no). Incluir un botón "Volver" para regresar a la página principal.
 Actor | Entrenador
 Requerimiento base | RQ-10
