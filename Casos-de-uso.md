@@ -1,4 +1,4 @@
-| Codigo | Nombre corto | Prioridad |
+| Código | Nombre corto | Prioridad |
 |------------------------------|------------------|----------------|
 |[CU01](cu01-Opciones-de-Inicio) | Seleccionar opción de inicio | Medio |
 |[CU02](cu02-Ingreso-el-jugador) | Verificar credenciales de jugador o entrenador | alto |
