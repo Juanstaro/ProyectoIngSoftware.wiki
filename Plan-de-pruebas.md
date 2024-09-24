@@ -62,31 +62,11 @@ Ver detalles de asistencia a partidos
 Historial de versiones
 
 | Fecha | Versión | Autor | Organización | Descripción |
-2024-10-01|
-1.0|
-Diego/Juan|
-Escuela de Fútbol|
-Pruebas iniciales de acceso y registro de jugadores. Se verificará el funcionamiento del inicio de sesión y la creación de cuentas de usuario.|
-2024-10-05|
-1.0|
-Diego/Juan|
-Escuela de Fútbol|
-Pruebas de gestión de entrenamientos. Se evaluará la funcionalidad de programar, listar y consultar entrenamientos por parte de los jugadores.|
-2024-10-10|
-1.0|
-Diego/Juan|
-Escuela de Fútbol|
-Pruebas de gestión de partidos. Se comprobará la capacidad de programar y listar partidos, tanto para jugadores como para entrenadores.|
-2024-10-15|
-1.0|
-Diego/Juan|
-Escuela de Fútbol|
-Pruebas de registro de pagos. Se validará la funcionalidad para que los entrenadores registren pagos de jugadores y se compruebe el acceso a las actividades.|
-2024-10-20|
-1.0|
-Diego/Juan|
-Escuela de Fútbol|
-Pruebas de alertas del sistema. Se evaluará el envío de alertas a los jugadores en caso de pagos pendientes y su impacto en la participación en actividades.|
+|2024-10-01|1.0|Diego/Juan|Escuela de Fútbol|Pruebas iniciales de acceso y registro de jugadores. Se verificará el funcionamiento del inicio de sesión y la creación de cuentas de usuario.|
+|2024-10-05|1.0|Diego/Juan|Escuela de Fútbol|Pruebas de gestión de entrenamientos. Se evaluará la funcionalidad de programar, listar y consultar entrenamientos por parte de los jugadores.|
+|2024-10-10|1.0|Diego/Juan|Escuela de Fútbol|Pruebas de gestión de partidos. Se comprobará la capacidad de programar y listar partidos, tanto para jugadores como para entrenadores.|
+|2024-10-15|1.0|Diego/Juan|Escuela de Fútbol|Pruebas de registro de pagos. Se validará la funcionalidad para que los entrenadores registren pagos de jugadores y se compruebe el acceso a las actividades.|
+12024-10-20|1.0|Diego/Juan|Escuela de Fútbol|Pruebas de alertas del sistema. Se evaluará el envío de alertas a los jugadores en caso de pagos pendientes y su impacto en la participación en actividades.|
 
 
 6. Criterios de Éxito
