@@ -69,7 +69,7 @@ Historial de versiones
 
 El sistema se considerará exitoso si:
 
-> Todos los casos de uso pasan las pruebas sin errores críticos.
+Todos los casos de uso pasan las pruebas sin errores críticos.
 Los usuarios pueden acceder y utilizar el sistema según lo previsto.
 Se pueden registrar pagos y asistencias correctamente.
 
