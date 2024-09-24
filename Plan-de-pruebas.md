@@ -61,11 +61,7 @@ Ver detalles de asistencia a partidos
 
 Historial de versiones
 
-|Fecha|
-Versión|
-Autor|
-Organización|
-Descripción|
+| Fecha | Versión | Autor | Organización | Descripción |
 2024-10-01|
 1.0|
 Diego/Juan|
