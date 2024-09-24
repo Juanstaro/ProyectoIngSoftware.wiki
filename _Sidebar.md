@@ -18,7 +18,7 @@
 * [Diseño UML de la solución](https://github.com/Juanstaro/ProyectoIngSoftware/wiki/Dise%C3%B1o-UML-de-la-soluci%C3%B3n)
 * [Diagrama de casos de uso](Diagrama-de-casos-de-uso)
 * [Diagrama de clases](Diagrama-de-clases)
-* [Plan de pruebas]()
+* [Plan de pruebas](Plan-de-pruebas)
 
 
 
