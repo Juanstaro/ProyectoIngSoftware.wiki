@@ -1,7 +1,7 @@
 Campo | Información
 -- | --
 Autor | Diego/ Juan
-Nombre | Asistencia a entrenamientos: Lista y detalles
+Nombre | Registrar asistencia a entrenamientos y consultar detalles
 Descripción | Mostrar la asistencia a entrenamientos Presentar la lista de asistencia de los jugadores a los entrenamientos, organizada por fecha y categoría. Incluir un botón "Seleccionar" para acceder a los detalles de asistencia. Añadir un botón "Volver" para regresar a la página principal.
 Actor | Entrenador
 Requerimiento base | RQ-09
