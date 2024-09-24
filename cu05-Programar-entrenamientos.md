@@ -1,7 +1,7 @@
 Campo | Información
 -- | --
 Autor | Diego/ Juan
-Nombre | Programar entrenamientos: Selección de fecha y agendamiento
+Nombre | Programar entrenamientos
 Descripción | Permitir programar entrenamientos: Facilitar al jugador la selección de una fecha en el calendario para programar un entrenamiento en su categoría correspondiente. Después de elegir la fecha, ofrecer un botón "Agendar" para registrar el entrenamiento y un botón "Volver" para regresar a la página principal.
 Datos salida | Confirmación de que el entrenamiento se ha programado de manera exitosa.
 Actor | Jugador
