@@ -13,10 +13,15 @@
 
 ***
 
-**Diseño UML de la solución**
+**Diseño**
 
 * [Diagrama de casos de uso](Diagrama-de-casos-de-uso)
 * [Diagrama de clases](Diagrama-de-clases)
+
+***
+
+**Prueba**
+
 * [Plan de pruebas](Plan-de-pruebas)
 
 
