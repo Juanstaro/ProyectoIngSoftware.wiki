@@ -1,7 +1,7 @@
 Campo | Información
 -- | --
 Autor | Diego/ Juan
-Nombre | Asistencia a partidos: Lista y detalles
+Nombre | Registrar asistencia a partidos y consultar detalles
 Descripción | Mostrar la asistencia a partidos Mostrar la lista de asistencia a partidos, organizada por fecha y categoría. Incluir un botón "Seleccionar" para ver los detalles de asistencia. Añadir un botón "Volver" para regresar a la página principal.
 Actor | Entrenador
 Requerimiento base | RQ-09
