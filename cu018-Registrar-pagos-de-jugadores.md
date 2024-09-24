@@ -1,7 +1,7 @@
 Campo | Información
 -- | --
 Autor | Diego/ Juan
-Nombre | Registro de pagos de jugadores
+Nombre | Registrar pagos de jugadores
 Descripción | Permitir registrar pagos Facilitar al entrenador el registro de pagos en efectivo, ingresando el nombre del jugador, el monto y la fecha del pago. Al registrar el pago, cambiar automáticamente el estado de suscripción del jugador a activo por el resto del mes. Incluir un botón "Registrar pago" para actualizar el estado del jugador.
 Actor | Entrenador
 Requerimiento base | RQ-08
