@@ -1,7 +1,7 @@
 Campo | Información
 -- | --
 Autor | Diego/ Juan
-Nombre | Lista de jugadores del club: Estado de suscripción
+Nombre | Consultar lista de jugadores y su estado de suscripción
 Descripción | Mostrar la lista de jugadores Presentar la lista de jugadores inscritos en el club, junto con su categoría y estado de suscripción (activa o inactiva). Organizar la información en columnas: nombre, categoría, estado de suscripción, y una casilla de color verde o rojo según el estado.
 Actor | Entrenador
 Requerimiento base | RQ-07
