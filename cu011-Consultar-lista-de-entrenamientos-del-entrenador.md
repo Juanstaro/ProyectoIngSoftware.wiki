@@ -1,7 +1,7 @@
 Campo | Información
 -- | --
 Autor | Diego/ Juan
-Nombre | Lista de entrenamientos del entrenador
+Nombre | Consultar lista de entrenamientos del entrenador
 Descripción | Mostrar la lista de entrenamientos del entrenador Presentar una lista de entrenamientos por fechas y categorías, con la opción de seleccionar un entrenamiento para ver detalles. Incluir un botón "Seleccionar" para acceder a la página de detalles de inscritos. Añadir un botón "Volver" para regresar a la página principal.
 Actor | Entrenador
 Requerimiento base | RQ-09
