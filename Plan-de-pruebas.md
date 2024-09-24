@@ -1,7 +1,7 @@
 
 ## 1. Introducción
 
-En esta pagina se describe el plan de pruebas para el sistema de gestión de asistencias y pagos en la Escuela de Fútbol. Este sistema tiene como objetivo optimizar la gestión interna del club, facilitando el registro de pagos de los jugadores y la toma de asistencia en entrenamientos y partidos.
+En esta página se describe el plan de pruebas para el sistema de gestión de asistencias y pagos en la Escuela de Fútbol. Este sistema tiene como objetivo optimizar la gestión interna del club, facilitando el registro de pagos de los jugadores y la toma de asistencia en entrenamientos y partidos.
 
 ## 2. Objetivos del Plan de Pruebas
 
