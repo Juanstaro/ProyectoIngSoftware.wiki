@@ -4,7 +4,7 @@
 Campo | Información
 -- | --
 Autor | Diego/ Juan
-Nombre | Ingreso del jugador: Verificación de credenciales
+Nombre | Verificar credenciales de jugador o entrenador
 Descripción | el usuario jugador debe ingresar su correo electrónico y una contraseña numérica de 4 dígitos. Si las credenciales no son válidas, el sistema debe mostrar una alerta indicándote que hay un error en los datos proporcionados.
 Datos salida | Se muestra una alerta indicándote que hay un error en los datos proporcionados y solicita validar e intentar de nuevo
 Actor | Jugador/Entrenador
