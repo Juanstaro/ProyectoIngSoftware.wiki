@@ -2,7 +2,7 @@
 |------------------------------|------------------|----------------|
 |[CU01](cu01-Seleccionar-opción-de-inicio) | Seleccionar opción de inicio | Medio |
 |[CU02](cu02-Verificar-credenciales-de-jugador-o-entrenador) | Verificar credenciales de jugador o entrenador | alto |
-|[CU03](cu03-Registro) | Registrar nuevos jugadores y clasificar por edad | Medio |
+|[CU03](cu03-Registrar-nuevos-jugadores-y-clasificar-por-edad) | Registrar nuevos jugadores y clasificar por edad | Medio |
 |[CU04](cu04-página-Principal) | Acceder a entrenamientos y partidos del jugador | Medio |
 |[CU05](cu05-Programar-entrenamientos) | Programar entrenamientos | Medio |
 |[CU06](cu06-Lista-de-entrenamientos) | Consultar lista de entrenamientos del jugador | bajo |
