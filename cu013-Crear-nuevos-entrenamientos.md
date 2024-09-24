@@ -1,7 +1,7 @@
 Campo | Información
 -- | --
 Autor | Diego/ Juan
-Nombre | Creación de nuevos entrenamientos por el entrenador
+Nombre | Crear nuevos entrenamientos
 Descripción | Permitir la creación de entrenamientos Permitir al entrenador ingresar la fecha y categoría de un nuevo entrenamiento. Mostrar alertas si la información es incorrecta, solicitando correcciones. Incluir un botón "Crear" para registrar el entrenamiento, que estará disponible para que los jugadores lo seleccionen. Mostrar un mensaje de éxito al crear el entrenamiento.
 Actor | Entrenador
 Requerimiento base | RQ-11
