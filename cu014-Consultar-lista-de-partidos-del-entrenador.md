@@ -1,7 +1,7 @@
 Campo | Información
 -- | --
 Autor | Diego/ Juan
-Nombre | Lista de partidos del entrenador
+Nombre | Consultar lista de partidos del entrenador
 Descripción | Mostrar la lista de partidos del entrenador Presentar una lista de partidos por fechas y categorías, con la opción de seleccionarlos. Incluir un botón "Seleccionar" para ver los detalles de los jugadores inscritos. Añadir un botón "Volver" para regresar a la página principal.
 Actor | Entrenador
 Requerimiento base | RQ-11
