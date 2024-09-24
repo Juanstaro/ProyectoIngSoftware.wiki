@@ -5,7 +5,7 @@
 |[CU03](cu03-Registrar-nuevos-jugadores-y-clasificar-por-edad) | Registrar nuevos jugadores y clasificar por edad | Medio |
 |[CU04](cu04-Acceder-a-entrenamientos-y-partidos-del-jugador) | Acceder a entrenamientos y partidos del jugador | Medio |
 |[CU05](cu05-Programar-entrenamientos) | Programar entrenamientos | Medio |
-|[CU06](cu06-Consultar-lista-de-entrenamientos) | Consultar lista de entrenamientos del jugador | bajo |
+|[CU06](cu06-Consultar-lista-de-entrenamientos-del-jugador) | Consultar lista de entrenamientos del jugador | bajo |
 |[CU07](cu07-Programar-partidos) | Programar partidos | Medio |
 |[CU08](cu08-Consultar-lista-de-partidos-del-jugador) | Consultar lista de partidos del jugador | bajo |
 |[CU09](cu09-Enviar-alertas-del-sistema-al-jugador) | Enviar alertas del sistema al jugador | Alto |
