@@ -16,7 +16,7 @@
 **Diseño**
 
 * [Diagrama de casos de uso](Diagrama-de-casos-de-uso)
-* [Diagrama de clases(UML)](Diagrama-de-clases)
+* [Diagrama de clases (UML)](Diagrama-de-clases)
 
 ***
 
