@@ -23,7 +23,7 @@
 **Prueba**
 
 * [Plan de pruebas](Plan-de-pruebas)
-* [Plan de pruebas]([FORMATO PLAN DE PRUEBAS.pdf](https://github.com/user-attachments/files/17251658/FORMATO.PLAN.DE.PRUEBAS.pdf))
+* [Plan de pruebas](https://github.com/user-attachments/files/17251658/FORMATO.PLAN.DE.PRUEBAS.pdf)
 
 
 
